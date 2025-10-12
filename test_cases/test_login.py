@@ -1,6 +1,6 @@
 import pytest
-from pageObjects.LoginPage import LoginPage
-from utilities.readProperties import ReadConfig
+from pages.login_page import LoginPage
+from utilities.read_properties import ReadConfig
 from utilities.customlogger import LogGen
 
 class Test_001_Login:

@@ -1,10 +1,10 @@
 import time
 import pytest
-from pageObjects.LoginPage import LoginPage
-from pageObjects.AddcustomerPage import AddCustomer
-from pageObjects.SearchCustomerPage import SearchCustomer
+from pages.login_page import LoginPage
+from pages.add_customer_page import AddCustomerPage
+from pages.search_customer_page import SearchCustomer
 from utilities.customlogger import LogGen
-from utilities.readProperties import ReadConfig
+from utilities.read_properties import ReadConfig
 
 class Test_SearchCustomerByEmail_003:
   baseURL = ReadConfig.getApplicationURL()
@@ -28,7 +28,7 @@ class Test_SearchCustomerByEmail_003:
     
     self.logger.info("******** Starting Search Customer By Email ********")
     
-    self.addcust = AddCustomer(self.driver)
+    self.addcust = AddCustomerPage(self.driver)
     self.addcust.clickOnCustomerMenu()
     self.addcust.clickOnCustomerMenuItem()
     

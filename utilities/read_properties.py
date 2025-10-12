@@ -6,15 +6,15 @@ config.read(".\\Configurations\\config.ini")
 class ReadConfig:
   @staticmethod
   def getApplicationURL():
-    url = config.get("Common info","baseURL")
+    url = config.get("common_info","baseURL")
     return url
-    
-  @staticmethod  
+
+  @staticmethod
   def getUseremail():
-    username = config.get('Common info','username')
-    return username  
-  
+    username = config.get('common_info','username')
+    return username
+
   @staticmethod
   def getPassword():
-    password = config.get("Common info", 'password')
+    password = config.get("common_info", 'password')
     return password

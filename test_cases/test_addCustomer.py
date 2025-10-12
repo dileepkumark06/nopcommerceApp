@@ -1,9 +1,9 @@
 import pytest
 import time
 from selenium.webdriver.common.by import By
-from pageObjects.LoginPage import LoginPage
-from pageObjects.AddcustomerPage import AddCustomer
-from utilities.readProperties import ReadConfig
+from pages.login_page import LoginPage
+from pages.add_customer_page import AddCustomerPage
+from utilities.read_properties import ReadConfig
 from utilities.customlogger import LogGen
 import string
 import random
@@ -29,7 +29,7 @@ class Test_002_AddCustomer:
     
     self.logger.info("******** Starting Add Customer Test **********")
     
-    self.addcust = AddCustomer(self.driver)
+    self.addcust = AddCustomerPage(self.driver)
     self.addcust.clickOnCustomerMenu()
     self.addcust.clickOnCustomerMenuItem()
     self.addcust.clickOnAddnew()
